@@ -1,0 +1,35 @@
+# Original dependencies
+numpy==2.3.2
+pandas==2.2.2
+yfinance==0.2.65
+matplotlib==3.8.4
+
+# Additional dependencies for improvements
+# OpenAI integration
+openai>=1.0.0
+
+# Alpaca trading API
+alpaca-trade-api>=3.0.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Enhanced data processing
+requests>=2.31.0
+pandas-datareader>=0.10.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.0.0
+
+# Logging
+structlog>=23.1.0
+
